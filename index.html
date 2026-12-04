@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9f9f3"><title>朝日便利店 · 互动漫游</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="viewer.js"></script>
+</head>
+<body data-mode="preview">
+<header><a class="brand" href="./index.html" aria-label="朝日便利店首页"><span class="sun" aria-hidden="true"></span><span>ASAHI MART<small lang="ja">あさひマート</small></span></a>
+<div class="header-actions"><button id="help" class="quiet"><span class="info" aria-hidden="true">?</span> 操作指南</button><button id="full" class="quiet icon" aria-label="进入全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></div></header>
+<main id="stage">
+<canvas id="world" tabindex="0" aria-label="便利店三维场景，使用 W A S D 或方向键移动"></canvas>
+<img id="cover" src="storefront.webp" alt="晴天下的朝日便利店，蓝橙绿三色檐带下是玻璃入口、自行车和售货机">
+<span id="position" class="location"><svg viewBox="0 0 24 24"><path d="M12 21s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg><span id="place">店铺外观</span></span>
+<div class="reticle" aria-hidden="true"></div>
+<div id="joystick" aria-label="触屏移动摇杆"><i></i></div>
+<span id="notice" role="status" aria-live="polite"></span>
+</main>
+<footer><div class="title"><span class="stripe"></span><div><span class="eyebrow">STORE WALKTHROUGH</span><h1>朝日便利店</h1></div></div>
+<div class="hints"><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> 移动 <i></i><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 3v6"/></svg><span id="lookHint">按住左键拖动</span></div>
+<div class="actions"><button id="reset" class="quiet" hidden>回到店外</button><button id="action" class="primary" aria-keyshortcuts="Space"><svg viewBox="0 0 24 24"><path id="actionIcon" d="m8 5 11 7-11 7Z"/></svg><span id="actionLabel">开始漫游</span></button></div></footer>
+<dialog id="guide"><div class="dialog-head"><h2>操作指南</h2><button id="close" class="quiet icon" aria-label="关闭">×</button></div>
+<dl><div><dt>前后左右移动</dt><dd>W A S D / 方向键</dd></div>
+<div><dt>默认环视</dt><dd>按住鼠标左键拖动，松开后停止转向</dd></div>
+<div><dt>跟随鼠标</dt><dd>按 <kbd>Tab</kbd> 后移动鼠标即可转向，再按一次切回拖动</dd></div>
+<div><dt>暂停或继续</dt><dd>按 <kbd>空格</kbd> 暂停，再按一次从原处继续</dd></div>
+<div><dt>加快脚步</dt><dd>按住 Shift</dd></div><div><dt>暂停漫游</dt><dd><kbd>Esc</kbd></dd></div><div><dt>触屏行走</dt><dd>左下摇杆移动，拖动画面转向</dd></div></dl>
+<p>从停车场走近玻璃门，门会自动滑开。</p></dialog>
+<noscript>请启用 JavaScript 后打开三维漫游。</noscript>
+</body></html>
